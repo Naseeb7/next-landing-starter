@@ -1,5 +1,12 @@
 export const SITE_CONFIG = {
-  name: "Next Landing Starter",
-  description: "Reusable Next.js starter template",
-  url: "https://example.com",
+  name: "",
+  description: "",
+  url: "",
+  author: "",
+  email: "",
+  links: {
+    github: "",
+    linkedin: "",
+    twitter: "",
+  },
 };

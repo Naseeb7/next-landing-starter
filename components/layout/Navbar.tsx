@@ -1,4 +1,5 @@
 import Container from "./Container";
+import { NAVIGATION } from "@/constants/navigation";
 
 export default function Navbar() {
   return (
@@ -8,9 +9,11 @@ export default function Navbar() {
           <h2 className="font-semibold">Logo</h2>
 
           <nav className="flex gap-6">
-            <a href="#">Home</a>
-            <a href="#">About</a>
-            <a href="#">Contact</a>
+            {NAVIGATION.map((item) => (
+              <a key={item.label} href={item.href}>
+                {item.label}
+              </a>
+            ))}
           </nav>
         </div>
       </Container>
